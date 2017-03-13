@@ -1,27 +1,29 @@
-List of codenames used for features of this library.
+List of codenames used for features of this library. Most of the fruits belong to the berry family.
 
-Apricot  
-Blueberry  
-Cranberry  
-Damson   
-Elderberry  
-Fig  
-Grapefruit  
-Honeyberry  
-Juniper berry  
-Kiwi  
-Lychee  
-Mulberry  
-Nectarine  
-Orange  
-Peach  
-Quince  
-Raspberry  
-Strawberry  
-Tamarillo  
-Ugli Fruit  
-V  
-W  
-X  
-Yuzu  
-Z  
+|Fruits|  
+|---|
+|Apricot|  
+|Blueberry|  
+|Cranberry|  
+|Damson|   
+|Elderberry|  
+|Fig|  
+|Grapefruit|  
+|Huckleberry|  
+|Juniper berry|  
+|Kiwi|  
+|Lychee|  
+|Mulberry|  
+|Nectarine|  
+|Orange|  
+|Peach|  
+|Quince|  
+|Raspberry|  
+|Strawberry|  
+|Tamarillo|  
+|Ugni Fruit|  
+|Velvet Apple|  
+|Watermelon|  
+|Xigua Fruit|  
+|Yewberry|  
+|Ziziphus Fruit|  
