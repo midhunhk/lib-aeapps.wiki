@@ -2,7 +2,7 @@ List of codenames used for features of this library. Most of the fruits belong t
 
 |Date   |Version |Codename|  
 |-------|--------|--------|
-|Apr 2013| 1.1 |Apricot|  
+|Apr 2013| 1.1.0 |Apricot|  
 |May 2014| 1.2.0-1.4.0 |Blueberry|  
 |Apr 2015| 1.5.0-1.5.1 |Cranberry|  
 |Nov 2016| 1.5.2-1.5.3 |Damson|   
