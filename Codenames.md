@@ -8,8 +8,8 @@ List of codenames used for features of this library. Most of the fruits belong t
 |Nov 2016| 1.5.2-1.5.3 |Damson|   
 |May 2017| 2.0 |Elderberry|  
 |Jul 2017| 2.1 |Fig|  
-|Oct 2017| 2.2 |Grapefruit|  
-|||Huckleberry| 
+|Nov 2017| 2.2 |Grapefruit|  
+|Jan 2018| 2.3 |Huckleberry| 
 |||Indian Plum|  
 |||Juniper berry|  
 |||Kiwi|  
