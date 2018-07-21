@@ -11,9 +11,9 @@ List of codenames used for features of this library. Most of the fruits belong t
 |Nov 2017| 2.2 |Grapefruit|  
 |Jan 2018| 2.3 |Huckleberry| 
 |Jul 2018| 3.0 |Indian Plum|  
-|Aug 2018| 4.0 |Juniper berry|  
+|Aug 2018| 4.0 |Juneberry|  
 |||Kiwi|  
-|||Lychee|  
+|||Lingonberry|  
 |||Mulberry|  
 |||Nectarine|  
 |||Orange|  
@@ -28,3 +28,6 @@ List of codenames used for features of this library. Most of the fruits belong t
 |||Xigua Fruit|  
 |||Yewberry|  
 |||Ziziphus Fruit|  
+
+#### References
+https://www.gardeningchannel.com/list-of-types-of-berries/
