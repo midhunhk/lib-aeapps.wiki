@@ -15,16 +15,16 @@ List of codenames used for features of this library. Most of the fruits belong t
 |||Kiwi|  
 |||Lingonberry|  
 |||Mulberry|  
-|||Nectarine|  
+|||Nannyberry|  
 |||Orange|  
-|||Peach|  
+|||Pokeberry|  
 |||Quince|  
 |||Raspberry|  
 |||Strawberry|  
-|||Tamarillo|  
+|||Tayberry|  
 |||Ugni Fruit|  
 |||Velvet Apple|  
-|||Watermelon|  
+|||Wineberry|  
 |||Xigua Fruit|  
 |||Yewberry|  
 |||Ziziphus Fruit|  
