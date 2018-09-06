@@ -11,7 +11,7 @@ List of codenames used for features of this library. Most of the fruits belong t
 |Nov 2017| 2.2 |Grapefruit|  
 |Jan 2018| 2.3 |Huckleberry| 
 |Jul 2018| 3.0 |Indian Plum|  
-|Aug 2018| 4.0 |Juneberry|  
+|TBD| 4.0 |Juneberry|  
 |||Kiwi|  
 |||Lingonberry|  
 |||Mulberry|  
