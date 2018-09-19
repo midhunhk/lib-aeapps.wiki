@@ -11,3 +11,9 @@
 ### Javadoc
  - https://medium.com/i-am-a-developer/styling-javadoc-90a514fba87e
  - https://github.com/kwf2030/doclava
+ - https://jitpack.io/com/github/midhunhk/ae-apps-library/v4.0.0.alpha.1/javadoc/
+ - https://github.com/jitpack/android-example/blob/master/library/build.gradle
+
+### Releasing
+#### Jitpack
+ - https://jitpack.io/docs/ANDROID/
