@@ -4,3 +4,6 @@
  - http://www.developerphil.com/nested-modules-in-gradle/
  - https://stackoverflow.com/questions/28658574/android-studio-how-to-make-modules-inside-a-subdirectory
  - https://stackoverflow.com/questions/27904930/how-can-i-move-a-module-inside-a-subdirectory/27906870
+
+### Upgrade to gradle dist 4.6
+ - https://stackoverflow.com/questions/49990933/configuration-on-demand-is-not-supported-by-the-current-version-of-the-android-g/51389449
