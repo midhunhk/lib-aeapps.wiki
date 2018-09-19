@@ -1,9 +1,21 @@
 ## Version 4.0
 
+### References for Multi Module Libraries
+ - https://github.com/jaredsburrows/android-gradle-java-mutli-module-template
+ - https://gist.github.com/gabrielemariotti/ad6672902464ee2392d0
+ - https://proandroiddev.com/multi-module-android-project-codebase-ffc153cf7a1e
+ - https://bytes.babbel.com/en/articles/2017-01-24-android-library-dependencies.html
+ - https://stackoverflow.com/questions/41761083/gradle-configuration-with-multi-module-android-library
+
 ### Nested Library Modules
  - http://www.developerphil.com/nested-modules-in-gradle/
  - https://stackoverflow.com/questions/28658574/android-studio-how-to-make-modules-inside-a-subdirectory
  - https://stackoverflow.com/questions/27904930/how-can-i-move-a-module-inside-a-subdirectory/27906870
+
+### Distributing Multi Module Libraries
+ - https://jitpack.io/docs/ANDROID/
+ - https://android.jlelse.eu/publish-multi-module-android-libraries-on-jitpack-339213f6224c
+ - https://medium.com/mindorks/distribute-multiple-module-library-on-bintray-for-java-and-android-developers-212216bc1aa7
 
 ### Upgrade to gradle dist 4.6
  - https://stackoverflow.com/questions/49990933/configuration-on-demand-is-not-supported-by-the-current-version-of-the-android-g/51389449
@@ -13,7 +25,10 @@
  - https://github.com/kwf2030/doclava
  - https://jitpack.io/com/github/midhunhk/ae-apps-library/v4.0.0.alpha.1/javadoc/
  - https://github.com/jitpack/android-example/blob/master/library/build.gradle
+ - https://github.com/nebula-plugins/gradle-aggregate-javadocs-plugin
+ - https://stackoverflow.com/questions/29663918/android-gradle-javadoc-annotation-does-not-exists
 
-### Releasing
-#### Jitpack
- - https://jitpack.io/docs/ANDROID/
+### Project Site
+ - https://mmistakes.github.io/jekyll-theme-basically-basic/
+ - https://github.com/mmistakes/minimal-mistakes
+ - https://github.com/mmistakes/so-simple-theme
