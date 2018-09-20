@@ -1,6 +1,23 @@
 Due to change in structure of the project, the following 
 
+## Java Components
+### Package Change
+Previously all the java components were available under the package `com.ae.apps.common`, starting from version 4.0, 
+these would be available under `com.ae.apps.lib`. The main reason for the change is it was confusing at times to 
+differentiate from application specific code and library code.
+
+### Modules
+
+
 ## Resources
+### Resource file
+The following animation resources were renamed to follow consistent.
+
+| Old name | New name |
+| -------- | -------- |
+| fade_in.xml | anim_fade_in.xml |
+| slide_in_top.xml | anim_slide_in_top.xml |
+
 ### Dimensions
 The dimension values that were supplied from the library were inconsistent and same values were being used 
 for both margin and padding. The following table lists the old dimensions and their values.
