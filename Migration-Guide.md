@@ -1,4 +1,6 @@
-Due to change in structure of the project, the following 
+Due to change in structure of the project, the following tips would help anyone using pre v4.0 library to be able to 
+migrate to the latest version. Keep in mind that this guide is still being updated and is subject to modification as 
+the APIs are being finalized. 
 
 ## Java Components
 ### Package Change
