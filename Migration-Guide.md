@@ -1,4 +1,5 @@
-Due to change in structure of the project, the following tips would help anyone using pre v4.0 library to be able to 
+## Summary
+Due to change in structure of the project, the following tips would help anyone using pre v 4.0 library to be able to 
 migrate to the latest version. Keep in mind that this guide is still being updated and is subject to modification as 
 the APIs are being finalized. 
 
@@ -9,7 +10,19 @@ these would be available under `com.ae.apps.lib`. The main reason for the change
 differentiate from application specific code and library code.
 
 ### Modules
+All the functionality provided by the library are separated into different modules.
 
+  - core
+    - custom views
+    - sms api
+  - contacts api
+  - multicontact
+  - database helpers
+  - runtime permissions
+  - mocks
+  - utilities
+
+Either all the modules could be referenced by a project or only required modules instead.
 
 ## Resources
 ### Resource file
