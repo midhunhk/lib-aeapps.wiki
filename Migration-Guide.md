@@ -36,7 +36,7 @@ Include the core library and change the implementation as documented below.
 > The old implementation used the name as `SMSManager`, which is the same name as a core Android class. As well as since it is not "managing any SMS", it was decided to change the naming to `ApiGateway` and re-architect the implementation.
 
 ### Access Contacts API
-Include the core library and change the implementation as documented below.
+Include the contacts-api library and change the implementation as documented below.
 
 `implementation 'com.github.midhunhk.ae-apps-library:contacts-api:<version>'`
 
