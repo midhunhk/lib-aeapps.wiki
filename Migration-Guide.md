@@ -3,11 +3,21 @@ Due to change in structure of the project, the following tips would help anyone 
 migrate to the latest version. Keep in mind that this guide is still being updated and is subject to modification as 
 the APIs are being finalized. 
 
+## Table of Contents
+1. [Java Components](#java-coponents)
+    1. [Package Name](#package-name-change)
+    2. [Modules](#modules)
+    3. [Access SMS API](#access-sms-api)
+    4. [Access Contacts API](#access-contacts-api)
+2. [Resources](#resources)
+    1. [Resource File](#resource-file)
+    2. [Dimensions](#dimensions)
+3. [Third Example](#third-example)
+
 ## Java Components
 ### Package Name Change
-Previously all the java components were available under the package `com.ae.apps.common`, starting from version 4.0, 
-these would be available under `com.ae.apps.lib`. The main reason for the change is it was confusing at times to 
-differentiate from application specific code and library code.
+Previously all the java components were available under the package `com.ae.apps.common`. 
+Starting from version 4.0, these would be available under `com.ae.apps.lib`. The main reason for the change is it was confusing at times to differentiate from application specific code and library code.
 
 ### Modules
 All the functionality provided by the library are separated into different modules.
@@ -48,6 +58,8 @@ Include the contacts-api library and change the implementation as documented bel
 
 > Call one of the initialize methods to have the library read and cache all contacts locally and then perform other operation on the API.
 
+[^Top](#table-of-contents)
+
 ## Resources
 ### Resource file
 The following animation resources were renamed to follow consistent.
@@ -86,3 +98,5 @@ Refer to the below table and update your references as applicable.
 | unit_l  | 16dp |
 | unit_xl  | 32dp |
 | unit_xxl  | 48dp |
+
+[^Top](#table-of-contents)
