@@ -4,7 +4,7 @@ migrate to the latest version. Keep in mind that this guide is still being updat
 the APIs are being finalized. 
 
 ## Java Components
-### Package Change
+### Package Name Change
 Previously all the java components were available under the package `com.ae.apps.common`, starting from version 4.0, 
 these would be available under `com.ae.apps.lib`. The main reason for the change is it was confusing at times to 
 differentiate from application specific code and library code.
@@ -23,6 +23,17 @@ All the functionality provided by the library are separated into different modul
   - utilities
 
 Either all the modules could be referenced by a project or only required modules instead.
+
+### Access SMS API
+Include the core library and change the implementation as documented below.
+
+`implementation 'com.github.midhunhk.ae-apps-library:core:<version>'`
+
+| Old Component | New Component |
+| ------------- | ------------- |
+| SMSManager    | SmsApiGateway |
+
+> The old implementation used the name as `SMSManager`, which is the same name as a core Android class. As well as since it is not "managing any SMS", it was decided to change the naming to `ApiGateway` and re-architect the implementation.
 
 ## Resources
 ### Resource file
