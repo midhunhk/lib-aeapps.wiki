@@ -7,8 +7,9 @@ the APIs are being finalized.
 1. [Java Components](#java-coponents)
     1. [Package Name](#package-name-change)
     2. [Modules](#modules)
-    3. [Access SMS API](#access-sms-api)
-    4. [Access Contacts API](#access-contacts-api)
+    3. [Models](#models)
+    4. [Access SMS API](#access-sms-api)
+    5. [Access Contacts API](#access-contacts-api)
 2. [Resources](#resources)
     1. [Resource File](#resource-file)
     2. [Dimensions](#dimensions)
@@ -16,12 +17,18 @@ the APIs are being finalized.
 ## Java Components
 ### Package Name Change
 Previously all the java components were available under the package `com.ae.apps.common`. 
-Starting from version 4.0, these would be available under `com.ae.apps.lib`. The main reason for the change is it was confusing at times to differentiate from application specific code and library code.
+Starting from version 4.0, these would be available under `com.ae.apps.lib`. 
+
+The major factor for the change is it was confusing at times to differentiate from application specific code and library code.
 
 ### Modules
 All the functionality provided by the library are separated into different modules.
+The dependencies between the modules is defined in the [Architecture](https://github.com/midhunhk/ae-apps-library/wiki/Architecture) page.
+
+Presently the following modules are present as part of the library.
 
   - core
+    - common models
     - custom views
     - sms api
   - contacts api
@@ -31,7 +38,19 @@ All the functionality provided by the library are separated into different modul
   - mocks
   - utilities
 
-Either all the modules could be referenced by a project or only required modules instead.
+Either all the modules could be referenced by a project or just the modules that are required.
+
+**Note:** `mocks` module contains mock implementations and utils that are mainly used for Unit Tests.
+
+### Models
+The models have been renamed from VO to Models, Follow the below table for 
+
+| Value Object Name               | Model Name                               |
+| ------------------------------- | ---------------------------------------- |
+| com.ae.apps.common.vo.ContactVo | com.ae.apps.lib.common.models.ContactInfo|
+| com.ae.apps.common.vo.MessageVo | com.ae.apps.lib.common.models.MessageInfo|
+| com.ae.apps.common.vo.PhoneNumberVo | com.ae.apps.lib.common.models.PhoneNumberInfo|
+| com.ae.apps.common.vo.ContactMessageVo | None|
 
 ### Access SMS API
 Include the core library and change the implementation as documented below.
@@ -40,7 +59,7 @@ Include the core library and change the implementation as documented below.
 
 | Old Component | New Component |
 | ------------- | ------------- |
-| SMSManager    | SmsApiGateway |
+| com.ae.apps.common.managers.SMSManager    | com.ae.apps.lib.api.sms.SmsApiGateway |
 
 > The old implementation used the name as `SMSManager`, which is the same name as a core Android class. As well as since it is not "managing any SMS", it was decided to change the naming to `ApiGateway` and re-architect the implementation.
 
@@ -51,7 +70,7 @@ Include the contacts-api library and change the implementation as documented bel
 
 | Old Component  | New Component     |
 | -------------- | ----------------- |
-| ContactManager | ContactApiGateway |
+| com.ae.apps.common.managers.ContactManager | com.ae.apps.lib.api.contacts.ContactApiGateway |
 
 > Since the old implementation didn't actually "manage any contacts", it has been re-architected as an `ApiGateway` since it provides an abstraction over the Contacts API of Android.
 
