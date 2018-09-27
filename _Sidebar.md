@@ -7,6 +7,7 @@
 * [[Facts]]
 
 **Version 4**
+* [[Information]]
 * [[Architecture]]
 * [[Migration Guide]]
 
