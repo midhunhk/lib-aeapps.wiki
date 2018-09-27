@@ -21,6 +21,8 @@ The following classes have been created as part of this implementation with the 
 ### Contacts API
 Previously an abstraction to the complex Android Contacts API was provided with `ContactManager` and related classes. Although it was updated to split the logic into a Service class, it has now been completely rewritten as `ContactsApiGateway`.
 
+The following classes are available under the following package `com.ae.apps.lib.api.contacts`
+
 | Class Name | Description |
 | ---------  | ----------- |
 | ContactsApiGateway | An interface that defines the Contacts API |
