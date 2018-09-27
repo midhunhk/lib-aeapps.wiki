@@ -17,3 +17,17 @@ The following classes have been created as part of this implementation with the 
 | AbstractSmsApiGateway | Provides some basic implementation of the API |
 | SmsApiGatewayImpl | An implementation of the API |
 | SmsApiUtils | Contains some utility functions used by the API |
+
+### Contacts API
+Previously an abstraction to the complex Android Contacts API was provided with `ContactManager` and related classes. Although it was updated to split the logic into a Service class, it has now been completely rewritten as `ContactsApiGateway`.
+
+| Class Name | Description |
+| ---------  | ----------- |
+| ContactsApiGateway | An interface that defines the Contacts API |
+| ContactsApiConstants | Contains internal constants used by the API |
+| AbstractContactsApiGateway | Provides some basic implementation of the API |
+| ContactsApiGatewayImpl | An implementation of the API |
+| ContactsApiUtils | Contains some utility functions used by the API |
+| ContactInfoFilterOptions | Specifies the filtering options while reading the contacts |
+| ContactInfoOptions | Specifies options for getting ContactInfo |
+| ContactsDataConsumer | An interface that must be implemented by a consumer of the API |
