@@ -13,6 +13,7 @@ the APIs are being finalized.
 2. [Resources](#resources)
     1. [Resource File](#resource-file)
     2. [Dimensions](#dimensions)
+    3. [Colors](#colors)
 
 ## Java Components
 ### Package Name Change
