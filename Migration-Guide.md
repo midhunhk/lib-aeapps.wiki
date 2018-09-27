@@ -117,4 +117,21 @@ Refer to the below table and update your references as applicable.
 | unit_xl  | 32dp |
 | unit_xxl  | 48dp |
 
+### Colors
+Colors that were named inconsistently have been removed and standardized as below.
+
+| color name |
+| ---------- |
+| color_white |
+| color_black |
+| color_red |
+| color_silver |
+| color_bright_orange |
+| color_grey_dark |
+| color_grey_light |
+| color_almost_white |
+| color_slate_blue_dark |
+| color_lime_green |
+| color_blue_dark |
+
 [^Top](#table-of-contents)
