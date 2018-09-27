@@ -16,5 +16,7 @@ A major redesign also allows to remove deprecated and non standard implementatio
 The library would also be supporting rapid releases with the help of JitPack.io, as its a pain and time consuming to release with jCenter with the current process.
 
 ### Resources
- - Take a look at the [New Architecture](https://github.com/midhunhk/ae-apps-library/wiki/Architecture) on how the library is being split into different modules.
- - The [Migration Guide](https://github.com/midhunhk/ae-apps-library/wiki/Migration-Guide) for specifics on how to migrate to the latest version from a previous version.
+ - Check out the [New Architecture](https://github.com/midhunhk/ae-apps-library/wiki/Architecture) on how the library is being split into different modules.
+ - The [Migration Guide](https://github.com/midhunhk/ae-apps-library/wiki/Migration-Guide) provides information on how to migrate to the latest version from a previous version.
+ - Found a bug? Raise an [Issue](https://github.com/midhunhk/ae-apps-library/issues/new?template=bug_report.md)
+ - Have a new idea or requirement? Suggest a new [Feature](https://github.com/midhunhk/ae-apps-library/issues/new?template=feature_request.md)
