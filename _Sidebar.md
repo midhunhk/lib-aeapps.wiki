@@ -1,6 +1,6 @@
 **Introduction**
 * [[Home]]
-* [Developer Site](http://midhunhk.github.io/ae-apps-library/)
+* [API Reference](http://midhunhk.github.io/ae-apps-library/)
 * [Dev Site (Beta)](https://htmlpreview.github.io/?https://github.com/midhunhk/ae-apps-library/blob/juneberry/docs/index.html)
 
 **Information**
