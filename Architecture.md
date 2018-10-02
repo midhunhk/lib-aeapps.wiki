@@ -4,7 +4,7 @@ This page provides specifics about the various architecture considerations taken
 ### Modules
 The cross dependencies among the new modules are visualized using [moon shine](https://github.com/midhunhk/moon-shine) project below.
 
-![Modules](https://github.com/midhunhk/ae-apps-library/blob/juneberry/docs/resources/architecture.png)
+![Modules](https://github.com/midhunhk/ae-apps-library/blob/juneberry/docs/resources/v4/architecture/modules-dependencies.png)
 
 ### SMS API
 The access to SMS API of Android previously supported with `SMSManager` has been changed to the `SmsApiGateway` classes and interfaces.
