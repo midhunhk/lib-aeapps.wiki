@@ -1,7 +1,7 @@
-<img src="https://github.com/midhunhk/ae-apps-library/blob/juneberry/docs/resources/v4/icons/labs_sample_app_144_square.png" alt="sample app icon" align="left"/> 
+<img src="https://github.com/midhunhk/ae-apps-library/blob/juneberry/docs/resources/v4/icons/labs_sample_app_144_square.png" alt="sample app icon" align="left"/>    
 
-### Sample App
+**Sample Android App**
 
 A Sample Android App that demonstrates few of the APIs and utilities of the library is under development.
 
-It will be available on the Google Play Store as a reference for Developers as well as for faster independent development of the library features.
+It will be available on the Google Play Store as a reference for Developers as well as for faster independent development of the library features. Previously new features were developed with each app and finally integrated with the library project.
