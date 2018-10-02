@@ -1,5 +1,4 @@
-## Version 4.0
-This page provides specifics about the various architecture considerations taken while designing and developing this version of the library.
+This page provides specifics about the various architecture considerations taken while designing and developing this version of the library. This page would be updated with more details soon.
 
 ### Modules
 The cross dependencies among the new modules are visualized using [moon shine](https://github.com/midhunhk/moon-shine) project below.
