@@ -14,6 +14,7 @@
 * [[Introduction]]
 * [[Architecture]]
 * [[Migration Guide]]
+* [[Sample App]]
 
 **Misc**
 * [[Gradle Commands]]
