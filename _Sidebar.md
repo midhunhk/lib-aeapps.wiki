@@ -19,3 +19,4 @@
 **Misc**
 * [[Gradle Commands]]
 * [[Research]]
+* [[Privacy Policy]]
