@@ -4,16 +4,22 @@ migrate to the latest version. Keep in mind that this guide is still being updat
 the APIs are being finalized. 
 
 ## Table of Contents
-1. [Java Components](#java-coponents)
+1. [Prerequisites](#prerequisites)
+2. [Java Components](#java-coponents)
     1. [Package Name](#package-name-change)
     2. [Modules](#modules)
     3. [Models](#models)
     4. [Access SMS API](#access-sms-api)
     5. [Access Contacts API](#access-contacts-api)
-2. [Resources](#resources)
+3. [Resources](#resources)
     1. [Resource File](#resource-file)
     2. [Dimensions](#dimensions)
     3. [Colors](#colors)
+
+## Prerequisites
+Please make sure the following items are taken into account when migrating to this version of the library.
+ - Use the gradle build system / Android Studio Project Format
+ - Use [AndroidX](https://developer.android.com/jetpack/androidx/) libraries instead of the support libraries
 
 ## Java Components
 ### Package Name Change
@@ -36,6 +42,7 @@ Presently the following modules are present as part of the library.
   - multicontact
   - database helpers
   - runtime permissions
+  - billing client
   - mocks
   - utilities
 
