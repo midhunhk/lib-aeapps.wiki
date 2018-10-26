@@ -1,7 +1,7 @@
 This page provides specifics about the various architecture considerations taken while designing and developing this version of the library. This page would be updated with more details soon.
 
 ### Modules
-The cross dependencies among the new modules are visualized using [moon shine](https://github.com/midhunhk/moon-shine) project below.
+The cross dependencies among the new modules are visualized using [moon shine](https://github.com/midhunhk/moon-shine) project below using this [data](https://github.com/midhunhk/ae-apps-library/blob/juneberry/docs/resources/v4/architecture/moon-shine-data.txt).
 
 ![Modules](https://github.com/midhunhk/ae-apps-library/blob/juneberry/docs/resources/v4/architecture/modules-dependencies.png)
 
