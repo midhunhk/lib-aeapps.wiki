@@ -97,7 +97,11 @@ The following animation resources were renamed to follow consistent.
 
 ### Dimensions
 The dimension values that were supplied from the library were inconsistent and same values were being used 
-for both margin and padding. The following table lists the old dimensions and their values.
+for both margin and padding. Refer to the below tables to see a comparison of the old and new values.
+
+<table>
+<tr>
+<td>
 
 | Old Dimen | Value |
 | --------- |------:|
@@ -113,7 +117,8 @@ for both margin and padding. The following table lists the old dimensions and th
 | card_margin | 6dp |
 | card_padding | 3dp |
 
-Refer to the below table and update your references as applicable.
+</td>
+<td>
 
 | New Dimen | Value |
 | --------- |------:|
@@ -124,6 +129,12 @@ Refer to the below table and update your references as applicable.
 | unit_l  | 16dp |
 | unit_xl  | 32dp |
 | unit_xxl  | 48dp |
+
+</td>
+</tr>
+</table>
+
+One could easily override these dimensions in the values-xxx for larger screens like tablets.
 
 ### Colors
 Colors that were named inconsistently have been removed and standardized as below.
@@ -141,5 +152,13 @@ Colors that were named inconsistently have been removed and standardized as belo
 | color_slate_blue_dark |
 | color_lime_green |
 | color_blue_dark |
+
+Additional Colors that may be added.
+
+| color name | hex value |
+|------------|-----------|
+| color_lavender | #E82D9E |
+| color_bright_red | #E1000A |
+| color_blue_grey| #ff21272b |
 
 [^Top](#table-of-contents)
