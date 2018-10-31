@@ -84,7 +84,7 @@ Include the contacts-api library and change the implementation as documented bel
 
 > Call one of the initialize methods to have the library read and cache all contacts locally and then perform other operation on the API.
 
-[^Top](#table-of-contents)
+[▲Top](#table-of-contents)
 
 ## Resources
 ### Resource file
@@ -161,4 +161,4 @@ Additional Colors that may be added.
 | color_bright_red | #E1000A |
 | color_blue_grey| #ff21272b |
 
-[^Top](#table-of-contents)
+[▲Top](#table-of-contents)
