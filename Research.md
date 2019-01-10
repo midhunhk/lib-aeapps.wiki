@@ -21,6 +21,7 @@
  - https://stackoverflow.com/questions/49990933/configuration-on-demand-is-not-supported-by-the-current-version-of-the-android-g/51389449
 
 ### Javadoc
+ - https://chrisguzman.svbtle.com/using-doclava-and-gradle-to-generate-javadocs
  - https://medium.com/i-am-a-developer/styling-javadoc-90a514fba87e
  - https://github.com/kwf2030/doclava
  - https://jitpack.io/com/github/midhunhk/ae-apps-library/v4.0.0.alpha.1/javadoc/
