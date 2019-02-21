@@ -28,6 +28,7 @@
  - https://github.com/jitpack/android-example/blob/master/library/build.gradle
  - https://github.com/nebula-plugins/gradle-aggregate-javadocs-plugin
  - https://stackoverflow.com/questions/29663918/android-gradle-javadoc-annotation-does-not-exists
+ - https://stackoverflow.com/questions/29162820/how-to-create-javadoc-using-android-studio-without-r-and-buildconfig
 
 ### Project Site
  - https://mmistakes.github.io/jekyll-theme-basically-basic/
