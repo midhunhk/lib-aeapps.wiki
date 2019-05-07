@@ -1,4 +1,5 @@
 ## Version 4.0
+This page lists out the links to all resources from research.
 
 ### References for Multi Module Libraries
  - https://github.com/jaredsburrows/android-gradle-java-mutli-module-template
@@ -34,3 +35,4 @@
  - https://mmistakes.github.io/jekyll-theme-basically-basic/
  - https://github.com/mmistakes/minimal-mistakes
  - https://github.com/mmistakes/so-simple-theme
+ - https://mod.io/
