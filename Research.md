@@ -36,3 +36,6 @@ This page lists out the links to all resources from research.
  - https://github.com/mmistakes/minimal-mistakes
  - https://github.com/mmistakes/so-simple-theme
  - https://mod.io/
+
+### Others
+ - https://android.jlelse.eu/search-on-recycler-view-android-e7661479481?source=bookmarks---------0-----------------------
