@@ -42,3 +42,20 @@ dependencies {
   implementation "com.github.midhunhk.ae-apps-library:utilities:$libAeAppsVersion"
 }
 ```
+
+
+## JCenter
+
+```
+repositories {
+  maven { 
+    url  "http://dl.bintray.com/midhunhk/android-libraries"     
+  }    
+}    
+```
+
+```
+dependencies {  
+  implementation 'com.ae.apps:android-libraries:3.0.2'
+}
+```
