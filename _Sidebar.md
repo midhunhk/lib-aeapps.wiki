@@ -7,6 +7,7 @@
 * [Changelog](https://github.com/midhunhk/ae-apps-library/blob/master/VersionHistory.md)
 * [Contributing](https://github.com/midhunhk/ae-apps-library/blob/master/.github/CONTRIBUTING.md)
 * [[Resources]]
+* [[Distribution]]
 * [[Codenames]]
 * [[Facts]]
 
