@@ -1,4 +1,4 @@
-<img src="https://github.com/midhunhk/ae-apps-library/blob/juneberry/docs/resources/v4/icons/labs_sample_app_144_square.png" alt="sample app icon" align="left"/>    
+<img src="https://raw.githubusercontent.com/midhunhk/artwork/master/AeAppLabs/exports/icons/sample-app/play-store-icon.png" alt="sample app icon" align="left"/>    
 
 **Sample Android App**
 
