@@ -10,16 +10,16 @@ allprojects {
   }  
 }
 ```  
-Add below dependency to project specific build.gradle
+Add below dependency to project specific build.gradle based on the Stable or Beta channel
 
-### Version 3.0 Stable
+### Stable Channel (Version 3.0)
 ```  
 dependencies {  
   implementation 'com.github.midhunhk:ae-apps-library:V3.0.2'  
 }  
 ```
 
-### Version 4.0 Beta
+### Beta Channel (Version 4.0)
 
 #### All Library
 You can use all of components from this library by using the below code.
@@ -28,10 +28,9 @@ dependencies {
   implementation 'com.github.midhunhk.ae-apps-library:v4.0.1-alpha.1'
 }
 ```
-
-### Specific Components
-With Version 4.0 of the library, now there is the possibility to load only specific features based on your needs.
-Now you don't need to load the entire library.
+#### Specific Components
+With Version 4.0 of the library, now there is the option to load only specific features based on your needs.
+Now you don't need to load the entire library. The `core` module is a required dependency.
 ```
 dependencies {
   def libAeAppsVersion = 'v4.0.1-alpha.1'
@@ -45,7 +44,7 @@ dependencies {
 
 
 ## JCenter
-
+This library was earlier distributed through JCenter.
 ```
 repositories {
   maven { 
