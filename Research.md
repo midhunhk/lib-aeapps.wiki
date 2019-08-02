@@ -1,4 +1,3 @@
-## Version 4.0
 This page lists out the links to all resources from research.
 
 ### References for Multi Module Libraries
@@ -39,3 +38,4 @@ This page lists out the links to all resources from research.
 
 ### Others
  - https://android.jlelse.eu/search-on-recycler-view-android-e7661479481?source=bookmarks---------0-----------------------
+ - https://developer.android.com/jetpack/androidx/versions
