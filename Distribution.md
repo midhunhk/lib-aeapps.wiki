@@ -42,6 +42,15 @@ dependencies {
 }
 ```
 
+### Development Snapshot (Unstable)
+The latest snapshot builds are available with the below settings.
+https://jitpack.io/#midhunhk/ae-apps-library/juneberry-SNAPSHOT
+
+```
+  dependencies {
+    implementation 'com.github.midhunhk.ae-apps-library:juneberry-SNAPSHOT'
+  }
+```
 
 ## JCenter
 This library was earlier distributed through JCenter.
