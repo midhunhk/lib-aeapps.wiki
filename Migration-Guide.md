@@ -37,7 +37,7 @@ Presently the following modules are present as part of the library.
   - core
     - common models
     - custom views
-    - sms api
+  - sms api
   - contacts api
   - multicontact
   - database helpers
@@ -48,7 +48,7 @@ Presently the following modules are present as part of the library.
 
 Either all the modules could be referenced by a project or just the modules that are required.
 
-**Note:** `mocks` module contains mock implementations and utils that are mainly used for Unit Tests.
+**Note:** `mocks` module contains mock implementations and utils that are mainly used for Unit Tests. It is used as a test dependency whenever possible.
 
 ### Models
 The models have been renamed from VO to Models, Follow the below table for 
