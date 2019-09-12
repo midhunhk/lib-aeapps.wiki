@@ -15,7 +15,7 @@ Add below dependency to project specific build.gradle based on the Stable or Bet
 ### Stable Channel (Version 3.0)
 ```  
 dependencies {  
-  implementation 'com.github.midhunhk:ae-apps-library:V3.0.2'  
+  implementation 'com.github.midhunhk:lib-aeapps:V3.0.2'  
 }  
 ```
 
@@ -25,7 +25,7 @@ dependencies {
 You can use all of components from this library by using the below code.
 ```
 dependencies {
-  implementation 'com.github.midhunhk.ae-apps-library:v4.0.1-alpha.1'
+  implementation 'com.github.midhunhk.lib-aeapps:v4.0.1-alpha.1'
 }
 ```
 #### Specific Components
@@ -34,21 +34,21 @@ Now you don't need to load the entire library. The `core` module is a required d
 ```
 dependencies {
   def libAeAppsVersion = 'v4.0.1-alpha.1'
-  implementation "com.github.midhunhk.ae-apps-library:core:$libAeAppsVersion"
-  implementation "com.github.midhunhk.ae-apps-library:contacts-api:$libAeAppsVersion"
-  implementation "com.github.midhunhk.ae-apps-library:runtime-permissions:$libAeAppsVersion"
-  implementation "com.github.midhunhk.ae-apps-library:multi-contact:$libAeAppsVersion"
-  implementation "com.github.midhunhk.ae-apps-library:utilities:$libAeAppsVersion"
+  implementation "com.github.midhunhk.lib-aeapps:core:$libAeAppsVersion"
+  implementation "com.github.midhunhk.lib-aeapps:contacts-api:$libAeAppsVersion"
+  implementation "com.github.midhunhk.lib-aeapps:runtime-permissions:$libAeAppsVersion"
+  implementation "com.github.midhunhk.lib-aeapps:multi-contact:$libAeAppsVersion"
+  implementation "com.github.midhunhk.lib-aeapps:utilities:$libAeAppsVersion"
 }
 ```
 
 ### Development Snapshot (Unstable)
 The latest snapshot builds are available with the below settings.
-https://jitpack.io/#midhunhk/ae-apps-library/juneberry-SNAPSHOT
+https://jitpack.io/#midhunhk/lib-aeapps/juneberry-SNAPSHOT
 
 ```
   dependencies {
-    implementation 'com.github.midhunhk.ae-apps-library:juneberry-SNAPSHOT'
+    implementation 'com.github.midhunhk.lib-aeapps:juneberry-SNAPSHOT'
   }
 ```
 
