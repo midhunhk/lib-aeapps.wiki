@@ -6,6 +6,7 @@ This page lists out the links to all resources from research.
  - https://proandroiddev.com/multi-module-android-project-codebase-ffc153cf7a1e
  - https://bytes.babbel.com/en/articles/2017-01-24-android-library-dependencies.html
  - https://stackoverflow.com/questions/41761083/gradle-configuration-with-multi-module-android-library
+ - https://medium.com/@aman210697/manage-your-dependencies-in-multi-module-android-project-eb4fc29066af
 
 ### Nested Library Modules
  - http://www.developerphil.com/nested-modules-in-gradle/
