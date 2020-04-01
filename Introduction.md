@@ -20,3 +20,4 @@ The library would also be supporting rapid releases with the help of JitPack.io,
  - The [Migration Guide](https://github.com/midhunhk/ae-apps-library/wiki/Migration-Guide) provides information on how to migrate to the latest version from a previous version.
  - Found a bug? Raise an [Issue](https://github.com/midhunhk/ae-apps-library/issues/new?template=bug_report.md)
  - Have a new idea or requirement? Suggest a new [Feature](https://github.com/midhunhk/ae-apps-library/issues/new?template=feature_request.md)
+ - Latest Juneberry [Snapshot Builds](https://jitpack.io/#midhunhk/lib-aeapps/juneberry-SNAPSHOT)
