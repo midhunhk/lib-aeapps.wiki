@@ -1,1 +1,1 @@
-(c) 2018 ae app labs
+&copy; 2020 ae app labs
