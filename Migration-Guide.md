@@ -30,7 +30,7 @@ The major factor for the change is it was confusing at times to differentiate fr
 
 ### Modules
 All the functionality provided by the library are separated into different modules.
-The dependencies between the modules is defined in the [Architecture](https://github.com/midhunhk/ae-apps-library/wiki/Architecture) page.
+The dependencies between the modules is defined in the [Architecture](https://github.com/midhunhk/lib-aeapps/wiki/Architecture) page.
 
 Presently the following modules are present as part of the library.
 
@@ -63,7 +63,7 @@ The models have been renamed from VO to Models, Follow the below table for
 ### Access SMS API
 Include the core library and change the implementation as documented below.
 
-`implementation 'com.github.midhunhk.ae-apps-library:core:<version>'`
+`implementation 'com.github.midhunhk.lib-aeapps:core:<version>'`
 
 | Old Component | New Component |
 | ------------- | ------------- |
@@ -74,7 +74,7 @@ Include the core library and change the implementation as documented below.
 ### Access Contacts API
 Include the contacts-api library and change the implementation as documented below.
 
-`implementation 'com.github.midhunhk.ae-apps-library:contacts-api:<version>'`
+`implementation 'com.github.midhunhk.lib-aeapps:contacts-api:<version>'`
 
 | Old Component  | New Component     |
 | -------------- | ----------------- |
@@ -88,7 +88,7 @@ Include the contacts-api library and change the implementation as documented bel
 
 ## Resources
 ### Resource file
-The following animation resources were renamed to follow consistent.
+The following animation resources were renamed to be consistent.
 
 | Old name | New name |
 | -------- | -------- |
@@ -134,7 +134,7 @@ for both margin and padding. Refer to the below tables to see a comparison of th
 </tr>
 </table>
 
-One could easily override these dimensions in the values-xxx for larger screens like tablets.
+These dimensions are set for mobile screen densities, and could easily be overridden in the values-xxx for larger screens like tablets.
 
 ### Colors
 Colors that were named inconsistently have been removed and standardized as below.
@@ -153,7 +153,7 @@ Colors that were named inconsistently have been removed and standardized as belo
 | color_lime_green |
 | color_blue_dark |
 
-Additional Colors that may be added.
+Additional Colors that are added.
 
 | color name | hex value |
 |------------|-----------|
