@@ -12,20 +12,11 @@ allprojects {
 ```  
 Add below dependency to project specific build.gradle based on the Stable or Beta channel
 
-### Stable Channel (Version 3.0)
-```  
-dependencies {  
-  implementation 'com.github.midhunhk:lib-aeapps:V3.0.2'  
-}  
-```
-
-### Beta Channel (Version 4.0)
-
 #### All Library
 You can use all of components from this library by using the below code.
 ```
 dependencies {
-  implementation 'com.github.midhunhk.lib-aeapps:v4.0.1-alpha.1'
+  implementation 'com.github.midhunhk.lib-aeapps:v4.0.4'
 }
 ```
 #### Specific Components
@@ -33,7 +24,7 @@ With Version 4.0 of the library, now there is the option to load only specific f
 Now you don't need to load the entire library. The `core` module is a required dependency.
 ```
 dependencies {
-  def libAeAppsVersion = 'v4.0.1-alpha.1'
+  def libAeAppsVersion = 'v4.0.4'
   implementation "com.github.midhunhk.lib-aeapps:core:$libAeAppsVersion"
   implementation "com.github.midhunhk.lib-aeapps:contacts-api:$libAeAppsVersion"
   implementation "com.github.midhunhk.lib-aeapps:runtime-permissions:$libAeAppsVersion"
@@ -50,6 +41,13 @@ https://jitpack.io/#midhunhk/lib-aeapps/juneberry-SNAPSHOT
   dependencies {
     implementation 'com.github.midhunhk.lib-aeapps:juneberry-SNAPSHOT'
   }
+```
+
+### Previous Version (Version 3.0)
+```  
+dependencies {  
+  implementation 'com.github.midhunhk:lib-aeapps:V3.0.2'  
+}  
 ```
 
 ## JCenter
