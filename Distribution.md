@@ -16,7 +16,7 @@ Add below dependency to project specific build.gradle based on the Stable or Bet
 You can use all of components from this library by using the below code.
 ```
 dependencies {
-  implementation 'com.github.midhunhk.lib-aeapps:4.0.5'
+  implementation 'com.github.midhunhk.lib-aeapps:4.0.6'
 }
 ```
 #### Specific Components
@@ -24,7 +24,7 @@ With Version 4.0 of the library, now there is the option to load only specific f
 Now you don't need to load the entire library. The `core` module is a required dependency.
 ```
 dependencies {
-  def libAeAppsVersion = '4.0.5'
+  def libAeAppsVersion = '4.0.6'
   implementation "com.github.midhunhk.lib-aeapps:core:$libAeAppsVersion"
   implementation "com.github.midhunhk.lib-aeapps:contacts-api:$libAeAppsVersion"
   implementation "com.github.midhunhk.lib-aeapps:runtime-permissions:$libAeAppsVersion"
