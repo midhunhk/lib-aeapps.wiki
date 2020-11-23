@@ -13,15 +13,15 @@ List of codenames used for features of this library. Most of the fruits belong t
 |Jan 2018| 2.3 |Huckleberry| 
 |Jul 2018| 3.0 |Indian Plum|  
 |Apr 2020| 4.0 |Juneberry|  
+|TBA|4.1|Kiwiberry|  
 
 ### Future Release Names
 |Date   |Version |Codename|  
 |-------|--------|--------|
-|||Kiwi|  
 |||Lingonberry|  
 |||Mulberry|  
 |||Nannyberry|  
-|||Orange|  
+|||Otricoli Orange Berry|  
 |||Pokeberry|  
 |||Quince|  
 |||Raspberry|  
@@ -35,4 +35,6 @@ List of codenames used for features of this library. Most of the fruits belong t
 |||Ziziphus Fruit|  
 
 #### References
-https://www.gardeningchannel.com/list-of-types-of-berries/
+https://www.gardeningchannel.com/list-of-types-of-berries/  
+https://leafyplace.com/types-of-berries/  
+https://luv2garden.com/berry_list.html  
