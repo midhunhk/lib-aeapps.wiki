@@ -43,3 +43,4 @@ This page lists out the links to all resources from research.
  - https://android.jlelse.eu/search-on-recycler-view-android-e7661479481?source=bookmarks---------0-----------------------
  - https://developer.android.com/jetpack/androidx/versions
  - https://help.github.com/en/articles/renaming-a-repository
+ - https://developer.android.com/guide/topics/providers/contacts-provider#ObsoleteData
