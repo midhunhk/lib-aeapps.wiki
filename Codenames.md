@@ -14,11 +14,11 @@ List of codenames used for features of this library. Most of the fruits belong t
 |Jul 2018| 3.0 |Indian Plum|  
 |Apr 2020| 4.0 |Juneberry|  
 |Mar 2021| 4.1 |Kiwiberry|  
+|Jun 2023| 4.2 |Lingonberry|
 
 ### Future Release Names
 |Date   |Version |Codename|  
 |-------|--------|--------|
-|||Lingonberry|  
 |||Mulberry|  
 |||Nannyberry|  
 |||Otricoli Orange Berry|  
