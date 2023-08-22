@@ -1,7 +1,10 @@
 ## Summary
-Due to change in structure of the project, the following tips would help anyone using pre v 4.0 library to be able to 
-migrate to the latest version. Keep in mind that this guide is still being updated and is subject to modification as 
-the APIs are being finalized. 
+Due to change in structure of the project, the following tips would help anyone using pre v4.0 library to be able to 
+migrate to the latest version. 
+
+There are some changes for version 5 of the library, as we migrate to newer versions of gradle, android gradle plugin and use maven publish.
+
+This guide is still being updated and is subject to modification as the APIs are being finalized. 
 
 ## Table of Contents
 1. [Prerequisites](#prerequisites)
@@ -87,6 +90,13 @@ Include the contacts-api library and change the implementation as documented bel
 [▲Top](#table-of-contents)
 
 ## Resources
+### Views
+Custom Views have also changed their package.
+
+| Old Name | New Name |
+| -------- | -------- |
+| com.ae.apps.common.views.EmptyRecyclerView | com.ae.apps.lib.custom.views.EmptyRecyclerView |
+
 ### Resource file
 The following animation resources were renamed to be consistent.
 
