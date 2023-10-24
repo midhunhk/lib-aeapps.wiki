@@ -21,18 +21,18 @@ List of codenames used for features of this library. Most of the fruits belong t
 |-------|--------|--------|
 |||Mulberry|  
 |||Nannyberry|  
-|||Otricoli Orange Berry|  
+|||Olive Berry|  
 |||Pokeberry|  
 |||Quince|  
 |||Raspberry|  
 |||Strawberry|  
 |||Tayberry|  
-|||Ugni Fruit|  
-|||Velvet Apple|  
+|||Ugni|  
+|||Viburnum Berry|  
 |||Wineberry|  
-|||Xigua Fruit|  
+|||Xigua|  
 |||Yewberry|  
-|||Ziziphus Fruit|  
+|||Ziziphus|  
 
 *Gogiberry*
 
@@ -40,3 +40,4 @@ List of codenames used for features of this library. Most of the fruits belong t
 https://www.gardeningchannel.com/list-of-types-of-berries/  
 https://leafyplace.com/types-of-berries/  
 https://luv2garden.com/berry_list.html  
+Chat GPT
