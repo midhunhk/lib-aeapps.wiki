@@ -23,7 +23,7 @@ com.github.midhunhk.lib-aeapps:runtime-permissions:$version-tag
 com.github.midhunhk.lib-aeapps:contacts-api:$version-tag  
 com.github.midhunhk.lib-aeapps:utilities:$version-tag  
 com.github.midhunhk.lib-aeapps:mocks:$version-tag  
-com.github.midhunhk.lib-aeapps:sms_api:$version-tag  
+com.github.midhunhk.lib-aeapps:sms-api:$version-tag  
 com.github.midhunhk.lib-aeapps:core:$version-tag  
 com.github.midhunhk.lib-aeapps:billing-client:$version-tag  
 com.github.midhunhk.lib-aeapps:multi-contact:$version-tag  
