@@ -18,7 +18,7 @@ There were a number of challenges that came up during the development of this mi
 ## Build Artifacts
 Artifacts are hosted on jitpack via: https://jitpack.io/#midhunhk/lib-aeapps
 
-✅ Build artifacts:
+✅ Build artifacts:  
 com.github.midhunhk.lib-aeapps:runtime-permissions:$version-tag  
 com.github.midhunhk.lib-aeapps:contacts-api:$version-tag  
 com.github.midhunhk.lib-aeapps:utilities:$version-tag  
