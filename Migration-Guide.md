@@ -37,15 +37,16 @@ The dependencies between the modules is defined in the [Architecture](https://gi
 
 Presently the following modules are present as part of the library.
 
+  - aeapps (new in v5, includes all other modules)
   - core
     - common models
     - custom views
-  - sms api
-  - contacts api
-  - multicontact
-  - database helpers
-  - runtime permissions
-  - billing client
+  - sms-api
+  - contacts-api
+  - multi-contact
+  - database-helpers
+  - runtime-permissions
+  - billing-client
   - mocks
   - utilities
 
@@ -66,7 +67,7 @@ The models have been renamed from VO to Models, Follow the below table for
 ### Access SMS API
 Include the core library and change the implementation as documented below.
 
-`implementation 'com.github.midhunhk.lib-aeapps:core:<version>'`
+`implementation 'com.github.midhunhk.lib-aeapps:sms-api:<version>'`
 
 | Old Component | New Component |
 | ------------- | ------------- |
