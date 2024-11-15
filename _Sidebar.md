@@ -1,7 +1,7 @@
 **Introduction**
 * [[Home]]
-* [API Reference](http://midhunhk.github.io/ae-apps-library/)
-* [Documentation](http://midhunhk.github.io/lib-aeapps/)
+* [API Reference](https://www.midhunhk.com/lib-aeapps/api/index.html)
+* [Documentation](https://www.midhunhk.com/lib-aeapps/)
 
 **Information**
 * [Changelog](https://github.com/midhunhk/ae-apps-library/blob/master/VersionHistory.md)
