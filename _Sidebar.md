@@ -7,7 +7,8 @@
 * [Changelog](https://github.com/midhunhk/ae-apps-library/blob/master/VersionHistory.md)
 * [Contributing](https://github.com/midhunhk/ae-apps-library/blob/master/.github/CONTRIBUTING.md)
 * [[Resources]]
-* [[Migration Guide]]
+* [[Migration Guide V4]]
+* [[Migration Guide V5]]
 * [[Distribution]]
 * [[Codenames]]
 * [[Facts]]
