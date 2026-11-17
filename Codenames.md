@@ -15,12 +15,12 @@ List of codenames used for features of this library. Most of the fruits belong t
 |Apr 2020| 4.0 |Juneberry|  
 |Mar 2021| 4.1 |Kiwiberry|  
 |Nov 2026| 5.0 |Lingonberry|
-|TBD     | next |Mulberry |
+|TBD     | 5.1 |Mulberry |
+|TBD     | next|Nannyberry|  
 
 ### Future Release Names
 |Date   |Version |Codename|  
 |-------|--------|--------|
-|||Nannyberry|  
 |||Orangeberry|  
 |||Pokeberry|  
 |||Quince|  
